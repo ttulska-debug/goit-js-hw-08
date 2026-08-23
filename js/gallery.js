@@ -96,12 +96,14 @@ gallery.addEventListener('click', event => {
 
   const largeImage = image.dataset.source;
 
-  const instance = basicLightbox.create(`
-    <img
-      src="${largeImage}"
-      alt="${image.alt}"
-    />
+    const instance = basicLightbox.create(`
+    <div class="modal">
+        <img
+        src="${largeImage}"
+        alt="${image.alt}"
+        />
+    </div>
   `);
-
+       
   instance.show();
 });
